@@ -1,9 +1,0 @@
-services:
-  - type: web
-    name: fb-sim
-    runtime: node
-    plan: free
-    buildCommand: node --check office-server.cjs && node --check freight-engine.cjs && node --check desk-app.js && node -e "require('./office-server.cjs')"
-    startCommand: npm start
-    healthCheckPath: /health
-
