@@ -1,0 +1,11 @@
+{
+  "name": "freight-desk",
+  "version": "2.0.0",
+  "private": true,
+  "scripts": {
+    "start": "node office-server.cjs"
+  },
+  "engines": {
+    "node": "22.x"
+  }
+}
